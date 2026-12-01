@@ -20,7 +20,7 @@ This is collection of solutions in Advent of Code from different editions:
 
 | Edition | Tasks  |
 |:--------|-------:|
-| 2015    | 12/50  |
+| 2015    | 34/50  |
 | 2016    |  0/50  |
 | 2017    |  5/50  |
 | 2018    | 32/50  |

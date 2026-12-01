@@ -3,7 +3,8 @@
  *
  *       Filename:  task1.cpp
  *
- *    Description:  AoC 2015 - Day X
+ *    Description:  AoC 2015 - Day 12
+ *                  --- Day 12: JSAbacusFramework.io ---
  *
  *        Version:  1.0
  *        Created:  27.10.2026
