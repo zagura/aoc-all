@@ -4,8 +4,9 @@
  *       Filename:  task1.cpp
  *
  *    Description:  AoC 2026 - Day 5
+ *                  --- Day 5: Rhythmic Factory ---
  *
- *        Version:  1.0
+ *        Version:  1.1
  *        Created:  05.12.2026
  *
  *         Author:  Michał Zagórski (zagura), <zagura6@gmail.com>
@@ -104,6 +105,9 @@ public:
     int64_t apply(int64_t input) const override {
         int64_t output = 0;
         int64_t mul = 1;
+        if (input == 0 and src == 0) {
+            output = dst;
+        }
         while (input > 0) {
             int64_t digit = input % 10;
             if (digit == src) {
@@ -196,15 +200,13 @@ int main(int argc, char* argv[]) {
     std::vector<int64_t> vals {};
     Buttons tmp;
     get_values(bts, 3, 0, vals, tmp);
-    // get_values(bts, 2, 0, vals, tmp);
-    // get_values(bts, 1, 0, vals, tmp);
     std::set<int64_t> uniqs {};
     for (const auto& v: vals) {
         uniqs.insert(v);
     }
     int64_t result = 0;
     for (const auto& v: uniqs) {
-        printf("Val: %" PRId64 "\n", v);
+        // printf("Val: %" PRId64 "\n", v);
         result += v;
     }
     ::printf("Task 1 result: %" PRId64 "\n", result);
